@@ -1,0 +1,12 @@
+{
+  success: true,
+  status: 200,
+  message: 'Login successful',
+  data: {
+    id: '68b0018b6f7da0028a4b2976',
+    name: 'Dixit',
+    email: 'testing@abc.com',
+    token: 'eff3ebf53363460bab6b48b78889b77cd8540dedc57747198b140dba9129bf52'
+  }
+}
+eff3ebf53363460bab6b48b78889b77cd8540dedc57747198b140dba9129bf52

@@ -1,0 +1,2 @@
+Booking ID: 954
+Delete Response Status: 201

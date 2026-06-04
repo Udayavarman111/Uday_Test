@@ -1,0 +1,20 @@
+[
+  {
+    "test_case": "Valid Login",
+    "email": "uday123@abc.com",
+    "Password": "demo123",
+    "exp_result": "uday123@abc.com"
+  },
+  {
+    "test_case": "Invalid Email",
+    "email": "abc",
+    "Password": "demo123",
+    "exp_result": "Please enter a valid email address."
+  },
+  {
+    "test_case": "User Not Found",
+    "email": "wrong@abc.com",
+    "Password": "demo123",
+    "exp_result": "No customer account found"
+  }
+]

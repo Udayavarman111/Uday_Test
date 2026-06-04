@@ -1,0 +1,12 @@
+{
+  success: true,
+  status: 200,
+  message: 'Login successful',
+  data: {
+    id: '69ef04e481124e029858f5a5',
+    name: 'Uday',
+    email: 'uday1@abc.com',
+    token: 'da54dbb595924d1685618e9821814cb43a3a92d478ec47ce8e5dae7c7dcda930'
+  }
+}
+da54dbb595924d1685618e9821814cb43a3a92d478ec47ce8e5dae7c7dcda930

@@ -1,0 +1,15 @@
+[
+    {
+      "testcase": "TC1",      
+      "card_type":"visa"
+    },
+    {
+      "testcase": "TC2",      
+      "card_type":"amex"
+    },
+    {
+      "testcase": "TC3",      
+      "card_type":"dinersclub"
+    }
+    
+]

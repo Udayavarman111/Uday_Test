@@ -1,0 +1,32 @@
+{
+  "name": "playwright_training",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "Smoke_Test": "playwright test --grep @smoke",
+    "Smoke_Test_List": "playwright test --grep @smoke --list",
+    "Sanity_Test": "playwright test --grep @sanity",
+    "test": "npx playwright test",
+    "docker:build": "docker build -t playwright_training .",
+    "docker:run": "docker run --rm -e HEADLESS=true playwright_training",
+    "test-orangehrm-login": "npx playwright test tests/Assignment/Fourth_Excercise_OrangeHRM_Login_Validation.spec.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@playwright/test": "^1.59.1",
+    "@types/node": "^25.6.0",
+    "allure-playwright": "^3.7.1"
+  },
+  "dependencies": {
+    "@axe-core/playwright": "^4.11.2",
+    "axe-html-reporter": "^2.2.11",
+    "csv-parse": "^6.2.1",
+    "dotenv": "^17.4.2",
+    "mysql": "^2.18.1",
+    "xlsx": "^0.18.5"
+  }
+}

@@ -1,0 +1,20 @@
+[
+    {
+      "ProductName": "Build your own computer",
+      "param":"320 GB"
+      },
+    {
+      "ProductName": "Build your own cheap computer",
+      "param":"320 GB"
+      
+    },
+    {
+    "ProductName": "Build your own expensive computer",
+    "param":"320 GB"
+     },
+    {
+    "ProductName": "Simple Computer",
+    "param":"Slow"
+    
+    }
+  ]
